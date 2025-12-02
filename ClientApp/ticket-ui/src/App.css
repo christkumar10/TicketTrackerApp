@@ -1,36 +1,17 @@
+/* Simple custom styles for Ticket Tracker */
 
-.container {
-  width: 80%;
-  margin: auto;
-  font-family: Arial, sans-serif;
+body {
+  background-color: #f8f9fa;
 }
 
 h1 {
-  text-align: center;
+  color: #333;
 }
 
-.filters {
-  display: flex;
-  justify-content: center;
-  margin-bottom: 20px;
+.card {
+  box-shadow: 0 2px 4px rgba(0,0,0,0.1);
 }
 
-.filters select {
-  margin: 0 10px;
-  padding: 5px;
-}
-
-table {
-  width: 100%;
-  border-collapse: collapse;
-}
-
-th, td {
-  border: 1px solid #ccc;
-  padding: 10px;
-  text-align: left;
-}
-
-select {
-  padding: 5px;
+.table {
+  background-color: white;
 }

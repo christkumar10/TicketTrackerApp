@@ -12,11 +12,9 @@ app.use(bodyParser.json());
 app.use(cors());
 
 // ✅ MongoDB Connection
-mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/ticketdb', {
-    useNewUrlParser: true,
-    useUnifiedTopology: true
-}).then(() => console.log('MongoDB connected'))
-  .catch(err => console.error('MongoDB connection error:', err));
+mongoose.connect(process.env.MONGO_URI || 'mongodb://localhost:27017/ticketdb')
+.then(() => console.log('MongoDB connected'))
+.catch(err => console.error('MongoDB connection error:', err));
 
 // ✅ Ticket Schema
 const ticketSchema = new mongoose.Schema({
